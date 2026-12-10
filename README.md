@@ -77,7 +77,7 @@ class Neuralnet(nn.Module):
 # Initialize the Model, Loss Function, and Optimizer
 ai_brain=Neuralnet()
 criteria=nn.MSELoss()
-optimizer=optim.RMSprop(sai_brain.parameters(),lr=0.001)
+optimizer=optim.RMSprop(ai_brain.parameters(),lr=0.001)
 
 def train_model(ai_brain,x_train,y_train,criteria,optmizer,epochs=4000):
     for i in range(epochs):
